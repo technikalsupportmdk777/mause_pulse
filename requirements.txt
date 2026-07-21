@@ -1,0 +1,8 @@
+aiogram==3.11.0
+aiogram-sqlite-storage==0.0.2
+plategaio==0.1.0
+paramiko==3.4.0
+python-dotenv==1.0.0
+qrcode==7.4.2
+Pillow==10.3.0
+aiohttp==3.9.5
